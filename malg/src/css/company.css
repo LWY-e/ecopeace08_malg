@@ -1,0 +1,358 @@
+.company_section {
+    padding: 0;
+    margin: 0;
+}
+
+.container.company {
+    max-width: none;
+    width: 100%;
+    padding: 0;
+}
+
+
+.company>div {
+    width: 100%;
+}
+
+.company h1 {
+    font-size: 24px;
+    color: white;
+}
+
+.company p {
+    font-size: 42px;
+    font-weight: 500;
+    color: white;
+}
+
+.company strong {
+    font-size: 42px;
+}
+
+.about1,
+.about2 {
+    display: flex;
+    width: 100%;
+}
+
+.about1 p {
+    font-family: 'KIMM_Light';
+}
+
+.about1 strong {
+    font-family: 'KIMM_bold';
+}
+
+.about1 {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.527), rgba(0, 0, 0, 0.5)), url('@assets/image/company2.png');
+    background-size: cover;
+    height: 600px;
+
+}
+
+.about2 {
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    height: 800px;
+}
+
+.about2>div {
+    width: 50%;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.about2>div:first-child {
+    align-items: center;
+}
+
+.about2 img {
+    width: 60%;
+}
+
+.about2 h1 {
+    color: black;
+    font-size: 48px;
+    font-family: 'KIMM_Bold';
+}
+
+.about2 p {
+    color: black;
+    font-size: 24px;
+}
+
+.about2 strong {
+    color: rgb(47, 155, 155);
+    font-size: 24px;
+}
+
+.about2 h5 {
+    font-size: 18px;
+    color: #5C5C5C
+}
+
+.vision {
+    display: flex;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+}
+
+.vision>div {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.vision>div>* {
+    position: relative;
+    z-index: 2;
+}
+
+.vision>div::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    overflow: hidden;
+    background-position: center;
+}
+
+.vision>div>* {
+    z-index: 1;
+}
+
+.vision>div:hover::before {
+    transform: scale(1.05);
+}
+
+.vision1::before {
+    background-size: cover;
+    transition: transform 0.5s ease;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.527), rgba(0, 0, 0, 0.5)), url('@assets/image/company1.png');
+}
+
+.vision2::before {
+    background-size: cover;
+    transition: transform 0.5s ease;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.527), rgba(0, 0, 0, 0.5)), url('@assets/image/company3.png');
+}
+
+
+.bi {
+    display: flex;
+    padding: 5rem 8rem;
+    justify-content: space-evenly;
+}
+
+.bi h1 {
+    color: black;
+}
+
+.bi h2 {
+    font-size: 28px;
+    font-weight: 500;
+}
+
+.bi p {
+    color: black;
+    font-size: 20px;
+}
+
+
+.bi_left {
+    display: flex;
+    flex-direction: column;
+    padding-top: 3rem;
+}
+
+.bi_left .bi_right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.bi_left {
+    width: 30%;
+}
+
+.bi_left h1 {
+    font-size: 48px;
+}
+
+.bi_right {
+    width: 60%;
+}
+
+.bi_right img {
+    padding: 2rem 0;
+}
+
+.bi1,
+.bi2 {
+    display: flex;
+    width: 100%;
+    border: 1px solid gray;
+    border-radius: 1rem;
+    margin: 1rem 0;
+}
+
+.bi1 {
+    align-items: center;
+    justify-content: center;
+}
+
+.bi>div>div>p {
+    font-size: 32px;
+}
+
+.bi2 {
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.bi2 h2 {
+    padding: 1rem 0rem 0rem 2rem;
+}
+
+.bi2>div {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+}
+
+.bi2>div>div {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+@media (max-width : 900px) {
+
+    .about2 h1 {
+        font-size: 24px;
+    }
+
+    .company p,
+    .about2 strong {
+        font-size: 15px;
+    }
+
+    .about1 strong {
+        font-size: 15px;
+    }
+
+    .about2>div {
+        width: 100%;
+    }
+
+    .about2 img {
+        width: 90%;
+    }
+
+
+    .vision {
+        flex-direction: column;
+    }
+
+    .vision>div {
+        width: 100%;
+        height: 50%;
+    }
+
+    .bi {
+        flex-direction: column;
+        padding: 2rem 5rem;
+    }
+
+    .bi_left,
+    .bi_right {
+        width: 100%;
+        padding: 2rem 0;
+    }
+
+}
+
+
+@media (max-width : 768px) {
+
+
+    .about2 img {
+        width: 90%;
+    }
+
+    .about2>div {
+        padding: 1rem;
+    }
+
+    .bi {
+        padding: 2rem;
+    }
+
+    .bi>div {
+        padding: 1rem;
+    }
+
+    .about2 h5 {
+        font-size: 12px;
+    }
+
+
+}
+
+@media (max-width : 450px) {
+    .about2 img {
+        width: 80%;
+    }
+
+    .about2>div {
+        padding: 1rem;
+    }
+
+    .about2 {
+        flex-direction: column;
+    }
+
+
+    .company p,
+    .about2 strong {
+        font-size: 12px;
+    }
+
+    .about1 strong {
+        font-size: 12px;
+    }
+
+    .bi {
+        padding: 1rem;
+    }
+
+    .bi>div>div>p {
+        font-size: 20px;
+    }
+
+    .bi {
+        flex-direction: column;
+        padding: 0;
+    }
+
+    .about2 h5 {
+        font-size: 10px;
+    }
+
+}
